@@ -38,3 +38,6 @@ use the editor.
 - Keep credit mutations server-only and atomic; verify wallet ownership before spending or granting to prevent forged balances.
 - Isolate preview/test wallets from live wallets, and grant live ad rewards only after Google's signed SSV callback to prevent client-side reward forgery.
 - Keep credit validation schemas browser-safe and import server-only wallet helpers inside server function handlers to preserve the bundle boundary.
+
+## Android frontend architecture
+- Package the primary Capacitor UI as local static client assets; keep AI, authentication, and credit secrets and operations on Lovable Cloud.

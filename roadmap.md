@@ -10,3 +10,6 @@
 - [x] Integrate Android rewarded test ads and signed reward verification.
 - [x] Recheck credit rules, security, chat, refunds, and mobile layout (17 tests passed; guest and signed-in flows checked).
 - [ ] Activate live ads (awaits real AdMob application/rewarded IDs, published callback configuration, and Android-device ad/consent testing; see ADS_SETUP.md).
+
+# Android local frontend
+- [ ] Phase 1: Static output is configured and fonts are bundled, but the accessible `dist/client` still contains the prior build; verify generated route HTML and local-server navigation before marking complete.

@@ -11,5 +11,9 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    // Emit static HTML entry points for the routes the app actually implements.
+    // Capacitor can load these files locally; Nitro remains the hosted API runtime.
+    pages: [{ path: "/" }, { path: "/library" }, { path: "/auth" }, { path: "/signup" }],
+    prerender: { enabled: true, autoStaticPathsDiscovery: false },
   },
 });
