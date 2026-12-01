@@ -12,4 +12,4 @@
 - [ ] Activate live ads (awaits real AdMob application/rewarded IDs, published callback configuration, and Android-device ad/consent testing; see ADS_SETUP.md).
 
 # Android local frontend
-- [ ] Phase 1: Static output is configured and fonts are bundled, but the accessible `dist/client` still contains the prior build; verify generated route HTML and local-server navigation before marking complete.
+- [ ] Phase 1: SPA shell output is configured at `/index.html` and the four routes remain listed; automated build checks pass, but `dist/client` is absent from the workspace, so static-server route/navigation verification is blocked.
