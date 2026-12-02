@@ -12,4 +12,5 @@
 - [ ] Activate live ads (awaits real AdMob application/rewarded IDs, published callback configuration, and Android-device ad/consent testing; see ADS_SETUP.md).
 
 # Android local frontend
-- [ ] Phase 1: SPA shell output is configured at `/index.html` and the four routes remain listed; automated build checks pass, but `dist/client` is absent from the workspace, so static-server route/navigation verification is blocked.
+- [ ] Phase 1: The one fresh production build created `/index.html` and its JS/CSS/font assets; client-side navigation works for all four routes, but prerender skipped `/library`, `/auth`, and `/signup` (max redirects), so direct loads and refresh return 404 on a plain static server.
+- [ ] Phase 2: Not started. Android APK generation is unavailable in this environment (Java/JDK and Android SDK are missing); disabling the remote URL also needs Cloud API routing first because AI, speech, and credit calls are relative to the app origin.
